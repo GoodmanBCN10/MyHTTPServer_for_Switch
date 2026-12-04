@@ -1,5 +1,7 @@
 **My HTTP Server for Switch**
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/goodmanbcn)
+
 **Transfer files from your Android device to your Nintendo Switch using HTTP protocol and DBI**
 
 My HTTP Server for Switch is an Android application designed for Nintendo Switch users who keep their files on their mobile device.
